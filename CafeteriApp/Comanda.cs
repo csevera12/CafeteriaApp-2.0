@@ -12,6 +12,7 @@ namespace CaferiApp
         private int mesa;
         private int codigo;
         private long tlf;
+        private int cantidad;
 
         public Comanda(List<Producto> productos, int mesa, int codigo, long tlf)
         {
